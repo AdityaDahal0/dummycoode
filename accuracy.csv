@@ -1,0 +1,11 @@
+user_id,trial_number,correct_answer,user_response,response_time,is_correct
+101,1,A,A,2.1,True
+101,2,B,A,2.5,False
+101,3,C,C,1.9,True
+101,4,D,D,2.0,True
+101,5,A,C,2.7,False
+101,6,B,B,1.8,True
+101,7,C,B,2.2,False
+101,8,D,D,2.1,True
+101,9,A,C,2.4,False
+101,10,B,A,2.6,False
