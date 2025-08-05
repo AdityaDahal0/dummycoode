@@ -46,3 +46,42 @@ interaction_count: Number of interactions (e.g., clicks, key presses) during the
 response_time_sec: Time in seconds taken to respond in the trial (may contain missing values).
 response_submitted: Boolean indicating if a response was submitted.
 time_on_task_sec: Total time spent on the task during the trial, in seconds.
+
+Hesitation Based Confidence
+Dataset Description
+The file hesitation_based_confidence_data.csv is a synthetic dataset capturing user response behavior on a trial-by-trial basis. It includes:
+user_id: Participant identifier.
+trial_number: Sequential trial index.
+stimulus_display_time: Timestamp when the stimulus was presented.
+first_action_time: Timestamp of the user's first action during the trial.
+final_response: The user's final response for the trial.
+accuracy: Indicator of whether the response was correct (1 = correct, 0 = incorrect).
+hesitation_time_sec: Duration (in seconds) from stimulus display to first action, representing hesitation.
+
+Reaction time
+Dataset Description
+The file reaction_time_sample.csv contains synthetic trial-level data recording task stimulus and response times. The dataset includes the following columns:
+trial_id: Unique identifier for each trial.
+stimulus_time: Timestamp when the stimulus was presented.
+response_time: Timestamp when the response was recorded.
+reaction_time_ms: Reaction time in milliseconds (may be pre-calculated).
+
+Task Completion
+Dataset Description
+The file task_completion_data.csv contains synthetic trial-level data capturing user task presentation and completion status. The dataset includes the following columns:
+user_id: Identifier for the user.
+trial_number: Sequential index of each trial.
+task_presented: Boolean indicating whether a task was presented in the trial.
+response_submitted: Boolean showing if the user submitted a response for the task.
+completion_time_sec: Time in seconds taken by the user to complete the task (may be blank if not completed).
+
+Working Memory Capacity
+Dataset Description
+The file working_memory_capacity_data.csv contains synthetic trial-level data from an n-back working memory task. The dataset includes the following columns:
+user_id: Identifier for the participant.
+trial_number: Sequential number of each trial.
+n_back_level: The n-back difficulty level for the trial (e.g., 1-back, 2-back, 3-back).
+stimulus: The stimulus presented in the trial.
+correct_answer: The expected correct response (boolean).
+user_response: The response given by the user (boolean).
+response_time_sec: Time taken to respond in seconds.
